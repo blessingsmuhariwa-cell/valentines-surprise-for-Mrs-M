@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Valentine’s Day Mamie 💕</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+    h1 {
+      margin-top: 40px;
+      font-size: 3em;
+      text-shadow: 2px 2px #ff6b6b;
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 15px;
+      line-height: 1.8;
+    }
+    .timeline {
+      text-align: left;
+    }
+    .timeline h2 {
+      text-align: center;
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+    .timeline p {
+      margin: 15px 0;
+    }
+    iframe {
+      margin-top: 30px;
+      border: none;
+      border-radius: 15px;
+    }
+    .hearts {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: -1;
+    }
+    .heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: red;
+      transform: rotate(45deg);
+      animation: float 8s infinite;
+    }
+    .heart::before,
+    .heart::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: red;
+      border-radius: 50%;
+    }
+    .heart::before { top: -10px; left: 0; }
+    .heart::after { left: 10px; top: 0; }
+    @keyframes float {
+      0% { transform: translateY(0) rotate(45deg); opacity: 1; }
+      100% { transform: translateY(-800px) rotate(45deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Happy Valentine’s Day Mamie 💕</h1>
+
+  <!-- Valentine Paragraph -->
+  <section>
+    <p>
+      To my dearest Takondwa Banda, my Mamie, my Mrs M—<br><br>
+      From the day we met as Hinata and Kakashi, I knew you were special.<br>
+      Since November 3rd, 2024, our journey has been filled with laughter, games, late-night talks, and unforgettable moments.<br>
+      You’ve been my light, my safe place, and my greatest adventure.<br>
+      Every Valentine’s Day reminds me of our first meeting, the shy smiles, the racing hearts, and the love that keeps growing stronger.<br>
+      No matter the distance, no matter the challenges, I choose you—always.<br><br>
+      Happy Valentine’s Day, my love.<br>
+      Forever yours, Mr M.
+    </p>
+  </section>
+
+  <!-- Timeline of Love Story -->
+  <section class="timeline">
+    <h2>Our Love Story 🌸</h2>
+    <p>✨ We first connected online in a scandals group—Hinata and Kakashi—bonding over anime and shared vibes.</p>
+    <p>✨ November 3rd, 2024: We made it official, talking day and night, playing Ludo, and sharing video calls.</p>
+    <p>✨ February 14th, 2025: Our first Valentine’s meet-up in Blantyre—shy smiles, chips at the market, laughter, and unforgettable memories.</p>
+    <p>✨ June 2025: I visited Ntcheu, and it felt like meeting for the first time again. Walks, lodges, laughter, and love.</p>
+    <p>✨ September 2025: Adventures together—smoking, watching IT: Welcome to Derry, SpongeBob, and exploring hills and mountains.</p>
+    <p>✨ January 2026: Our longest time together in Zomba—cooking, gaming (GTA, Blood Strike, Water Sort), anime marathons (Chainsaw Man, Demon Slayer), and endless laughter.</p>
+    <p>✨ Through ups and downs, birthdays, TikToks, and even financial struggles, you’ve shown me love, patience, and strength. You gave me your top when I was cold, your money when I needed it, and your heart every single day.</p>
+    <p>✨ Mamie, you are my partner, my best friend, my Mrs M. Our journey is just beginning, and I’m grateful for every chapter we write together.</p>
+  </section>
+
+  <!-- Music Embed -->
+  <section>
+    <h2>Our Song 🎶</h2>
+    <iframe width="300" height="80" 
+      src="https://open.spotify.com/embed/track/2xLMifQCjDGFmkHkpNLD9h" 
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+    </iframe>
+    <p><i>“Drugs You Should Try It” by Travis Scott—your favorite, now forever ours.</i></p>
+  </section>
+
+  <!-- Floating hearts -->
+  <div class="hearts">
+    <div class="heart" style="left:10%; animation-delay:0s;"></div>
+    <div class="heart" style="left:30%; animation-delay:2s;"></div>
+    <div class="heart" style="left:50%; animation-delay:4s;"></div>
+    <div class="heart" style="left:70%; animation-delay:1s;"></div>
+    <div class="heart" style="left:90%; animation-delay:3s;"></div>
+  </div>
+</body>
+</html>
